@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "outDir": "build",
+    "target": "ES6",
+    "sourceMap": true,
+    "lib": [
+      "ES6",
+      "DOM",
+      "ESNext"
+    ],
+    "typeRoots": [
+      "@types",
+      "node_modules/@types"
+    ],
+    "baseUrl": "."
+  },
+  "include": [
+    "@types/**/*.d.ts",
+    "src/**/*.ts"
+  ],
+  "paths": {
+    "modlib": [
+      "modlib"
+    ]
+  },
+}
